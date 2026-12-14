@@ -1,7 +1,6 @@
 ## Auteurs
-- BEN HAJ SALAH Yasmine
-- CHOUCHANE Chifa
-- DOUIDY Fadwa
+- DOUIDY Fadwa/  BEN HAJ SALAH Yasmine
+  
 Fleetman
 Déploiement d’une Application Microservices sur Kubernetes
  1. Présentation du Projet
