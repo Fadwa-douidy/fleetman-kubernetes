@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fleetman-web-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fleetman-web-app
+  template:
+    metadata:
+      labels:
+        app: fleetman-web-app
+    spec:
+      containers:
+      - name: web-app
+        image: supinfo4kube/web-app:1.1.0
+        ports:
+          - containerPort: 80
+        env:
+          - name: SPRING_PROFILES_ACTIVE
+            value: production-microservice
